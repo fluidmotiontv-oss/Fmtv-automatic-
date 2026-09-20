@@ -1,0 +1,6 @@
+{
+  "name": "Fluid Motion TV Automation",
+  "description": "DawnEngine automation pipeline for Fluid Motion TV: inventory auditor, 20-clip scenic video sequence assembler, 90 BPM ambient synthesizer, EDL/FFmpeg export engine, and CLI generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
